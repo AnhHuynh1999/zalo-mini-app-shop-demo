@@ -1,0 +1,31 @@
+{
+  "name": "shop-thoi-trang",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Zalo Mini App bán quần áo, mẫu khởi đầu của studio. Code tự viết trên zmp-ui và zmp-sdk.",
+  "type": "module",
+  "scripts": {
+    "start": "zmp start",
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "deploy": "zmp deploy",
+    "server": "node server/server.mjs",
+    "test:server": "node --test server/orders.test.mjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "6.28.0",
+    "zmp-sdk": "2.39.9",
+    "zmp-ui": "1.11.5"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@vitejs/plugin-react": "4.3.4",
+    "typescript": "5.6.3",
+    "vite": "5.4.21",
+    "zmp-vite-plugin": "1.1.6"
+  }
+}
