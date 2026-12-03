@@ -1,0 +1,191 @@
+{
+  "shop": {
+    "name": "Tiệm Áo Gió",
+    "giftWrapPrice": 15000,
+    "sizeGuide": "S 45–52kg · M 52–60kg · L 60–68kg · XL 68–76kg. Phân vân giữa hai size thì chọn size lớn hơn."
+  },
+  "categories": [
+    {
+      "id": "ao-thun",
+      "name": "Áo thun"
+    },
+    {
+      "id": "so-mi",
+      "name": "Sơ mi"
+    },
+    {
+      "id": "quan",
+      "name": "Quần"
+    },
+    {
+      "id": "vay",
+      "name": "Váy"
+    },
+    {
+      "id": "phu-kien",
+      "name": "Phụ kiện"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Áo thun cotton basic",
+      "category": "ao-thun",
+      "price": 159000,
+      "salePrice": 129000,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Trắng",
+        "Đen",
+        "Be"
+      ],
+      "description": "Cotton 100%, dày vừa, mặc đi làm hay đi chơi đều hợp.",
+      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%20200%22%3E%3Crect%20width%3D%22200%22%20height%3D%22200%22%20fill%3D%22%23f5efe6%22/%3E%3Cg%20transform%3D%22translate%28100%20100%29%20scale%280.68%29%20translate%28-100%20-100%29%22%3E%3Cpath%20d%3D%22M60%2040%20L85%2028%20Q100%2040%20115%2028%20L140%2040%20L160%2070%20L138%2080%20L132%2070%20L132%20170%20L68%20170%20L68%2070%20L62%2080%20L40%2070%20Z%22%20fill%3D%22%23f7f7f2%22%20stroke%3D%22%233f3a33%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22/%3E%3C/g%3E%3C/svg%3E"
+    },
+    {
+      "id": "p2",
+      "name": "Áo thun oversize",
+      "category": "ao-thun",
+      "price": 199000,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Đen",
+        "Trắng"
+      ],
+      "description": "Form rộng, vai rơi. Muốn mặc ôm hơn thì chọn lùi một size.",
+      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%20200%22%3E%3Crect%20width%3D%22200%22%20height%3D%22200%22%20fill%3D%22%23f5efe6%22/%3E%3Cg%20transform%3D%22translate%28100%20100%29%20scale%280.68%29%20translate%28-100%20-100%29%22%3E%3Cpath%20d%3D%22M60%2040%20L85%2028%20Q100%2040%20115%2028%20L140%2040%20L160%2070%20L138%2080%20L132%2070%20L132%20170%20L68%20170%20L68%2070%20L62%2080%20L40%2070%20Z%22%20fill%3D%22%232f2f2f%22%20stroke%3D%22%233f3a33%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22/%3E%3C/g%3E%3C/svg%3E"
+    },
+    {
+      "id": "p3",
+      "name": "Sơ mi linen tay dài",
+      "category": "so-mi",
+      "price": 289000,
+      "salePrice": 249000,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Be",
+        "Trắng"
+      ],
+      "description": "Vải linen thoáng, hơi nhăn tự nhiên, nên giặt tay hoặc dùng túi giặt.",
+      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%20200%22%3E%3Crect%20width%3D%22200%22%20height%3D%22200%22%20fill%3D%22%23f5efe6%22/%3E%3Cg%20transform%3D%22translate%28100%20100%29%20scale%280.68%29%20translate%28-100%20-100%29%22%3E%3Cpath%20d%3D%22M62%2038%20L88%2028%20L100%2046%20L112%2028%20L138%2038%20L160%2072%20L140%2082%20L134%2074%20L134%20172%20L66%20172%20L66%2074%20L60%2082%20L40%2072%20Z%20M100%2046%20L100%20172%22%20fill%3D%22%23efe3cf%22%20stroke%3D%22%233f3a33%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22/%3E%3C/g%3E%3C/svg%3E"
+    },
+    {
+      "id": "p4",
+      "name": "Sơ mi kẻ sọc",
+      "category": "so-mi",
+      "price": 259000,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Xanh nhạt"
+      ],
+      "description": "Sọc xanh nhạt, cổ bẻ, mặc đóng thùng gọn gàng.",
+      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%20200%22%3E%3Crect%20width%3D%22200%22%20height%3D%22200%22%20fill%3D%22%23f5efe6%22/%3E%3Cg%20transform%3D%22translate%28100%20100%29%20scale%280.68%29%20translate%28-100%20-100%29%22%3E%3Cpath%20d%3D%22M62%2038%20L88%2028%20L100%2046%20L112%2028%20L138%2038%20L160%2072%20L140%2082%20L134%2074%20L134%20172%20L66%20172%20L66%2074%20L60%2082%20L40%2072%20Z%20M100%2046%20L100%20172%22%20fill%3D%22%23cfe0ee%22%20stroke%3D%22%233f3a33%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22/%3E%3C/g%3E%3C/svg%3E"
+    },
+    {
+      "id": "p5",
+      "name": "Quần jean ống suông",
+      "category": "quan",
+      "price": 349000,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Xanh đậm",
+        "Xanh nhạt"
+      ],
+      "description": "Jean co giãn nhẹ, lưng cao, ống suông dài chạm mắt cá.",
+      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%20200%22%3E%3Crect%20width%3D%22200%22%20height%3D%22200%22%20fill%3D%22%23f5efe6%22/%3E%3Cg%20transform%3D%22translate%28100%20100%29%20scale%280.68%29%20translate%28-100%20-100%29%22%3E%3Cpath%20d%3D%22M66%2030%20L134%2030%20L140%20172%20L110%20172%20L100%2080%20L90%20172%20L60%20172%20Z%22%20fill%3D%22%235d7ea6%22%20stroke%3D%22%233f3a33%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22/%3E%3C/g%3E%3C/svg%3E"
+    },
+    {
+      "id": "p6",
+      "name": "Quần short kaki",
+      "category": "quan",
+      "price": 189000,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Be",
+        "Đen"
+      ],
+      "description": "Kaki mềm, dài trên gối, có túi hai bên.",
+      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%20200%22%3E%3Crect%20width%3D%22200%22%20height%3D%22200%22%20fill%3D%22%23f5efe6%22/%3E%3Cg%20transform%3D%22translate%28100%20100%29%20scale%280.68%29%20translate%28-100%20-100%29%22%3E%3Cpath%20d%3D%22M64%2050%20L136%2050%20L142%20130%20L108%20130%20L100%2092%20L92%20130%20L58%20130%20Z%22%20fill%3D%22%23c8b48e%22%20stroke%3D%22%233f3a33%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22/%3E%3C/g%3E%3C/svg%3E"
+    },
+    {
+      "id": "p7",
+      "name": "Váy midi hoa nhí",
+      "category": "vay",
+      "price": 329000,
+      "salePrice": 279000,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Hồng"
+      ],
+      "description": "Voan hai lớp, có lót, dây buộc eo điều chỉnh được.",
+      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%20200%22%3E%3Crect%20width%3D%22200%22%20height%3D%22200%22%20fill%3D%22%23f5efe6%22/%3E%3Cg%20transform%3D%22translate%28100%20100%29%20scale%280.68%29%20translate%28-100%20-100%29%22%3E%3Cpath%20d%3D%22M82%2028%20L118%2028%20L120%2062%20L150%20172%20L50%20172%20L80%2062%20Z%22%20fill%3D%22%23f1b6bd%22%20stroke%3D%22%233f3a33%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22/%3E%3C/g%3E%3C/svg%3E"
+    },
+    {
+      "id": "p8",
+      "name": "Túi tote canvas",
+      "category": "phu-kien",
+      "price": 129000,
+      "sizes": [],
+      "colors": [
+        "Kem",
+        "Đen"
+      ],
+      "description": "Canvas dày, có túi nhỏ bên trong, đựng vừa laptop 13 inch.",
+      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%20200%22%3E%3Crect%20width%3D%22200%22%20height%3D%22200%22%20fill%3D%22%23f5efe6%22/%3E%3Cg%20transform%3D%22translate%28100%20100%29%20scale%280.68%29%20translate%28-100%20-100%29%22%3E%3Cpath%20d%3D%22M56%2076%20L144%2076%20L150%20172%20L50%20172%20Z%20M78%2076%20Q78%2036%20100%2036%20Q122%2036%20122%2076%22%20fill%3D%22%23e9dcc3%22%20stroke%3D%22%233f3a33%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22/%3E%3C/g%3E%3C/svg%3E"
+    }
+  ],
+  "banners": [
+    {
+      "title": "Bộ sưu tập Thu",
+      "subtitle": "Linen, cotton, màu đất dễ phối",
+      "bg": "#efe3cf",
+      "fg": "#5b4630"
+    },
+    {
+      "title": "Freeship đơn từ 399k",
+      "subtitle": "Nội thành, đến hết tháng",
+      "bg": "#dbe7f0",
+      "fg": "#2c4a63"
+    },
+    {
+      "title": "Không vừa size?",
+      "subtitle": "Đổi size miễn phí trong 7 ngày",
+      "bg": "#f6dfe1",
+      "fg": "#7a2f3a"
+    }
+  ]
+}
